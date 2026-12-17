@@ -1,0 +1,8 @@
+# lbconfig.yaml
+apiVersion: gateway.k8s.aws/v1beta1
+kind: LoadBalancerConfiguration
+metadata:
+  name: app-gw-lbconfig
+  namespace: boutique-app
+spec:
+  scheme: internet-facing

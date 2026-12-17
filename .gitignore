@@ -28,3 +28,11 @@ release/wi-kubernetes-manifests.yaml
 vendor/
 *.pem
 .terraform
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+.env
+.env.*
+!.env.example
